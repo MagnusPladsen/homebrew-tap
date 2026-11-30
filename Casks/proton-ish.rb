@@ -1,6 +1,6 @@
 cask "proton-ish" do
-  version "1.0.70"
-  sha256 "5783518b67b61791f694643dc9fd64411acb1936d491238ee1a0e2af64444375"
+  version "1.0.71"
+  sha256 "e3c1f596a7831ff1b54b3ee7c7f1c1f74fc993cf92dbfd1174cd2437c64779ef"
 
   url "https://github.com/MagnusPladsen/Proton-ish/releases/download/v#{version}/Proton-ish.zip"
   name "Proton-ish"
